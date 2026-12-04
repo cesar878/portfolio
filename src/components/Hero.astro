@@ -1,0 +1,65 @@
+---
+import { content } from '../data/content';
+import { profile } from '../data/profile';
+
+const t = content.hero;
+const ctaHref = profile.calendar || '#contact';
+---
+
+<section class="hero">
+  <div class="container">
+    <p class="badge reveal"><span class="dot"></span>{t.badge}</p>
+    <h1 class="reveal" set:html={t.title} />
+    <p class="intro reveal">{t.intro}</p>
+    <div class="actions reveal">
+      <a class="btn btn-primary" href={ctaHref} target={profile.calendar ? '_blank' : undefined} rel="noopener">{t.ctaPrimary} →</a>
+      <a class="btn" href="#projects">{t.ctaSecondary}</a>
+    </div>
+    <dl class="meta reveal">
+      {t.meta.map(([k, v]) => (
+        <div>
+          <dt>{k}</dt>
+          <dd>{v}</dd>
+        </div>
+      ))}
+    </dl>
+  </div>
+
+  <div class="container stats">
+    {content.stats.map(([num, label]) => (
+      <div class="stat reveal">
+        <strong>{num}</strong>
+        <span>{label}</span>
+      </div>
+    ))}
+  </div>
+</section>
+
+<style>
+  .hero {
+    padding-block: clamp(4rem, 10vw, 8rem) clamp(3rem, 6vw, 5rem);
+    background:
+      radial-gradient(60rem 30rem at 85% -10%, color-mix(in srgb, var(--accent) 18%, transparent), transparent 60%),
+      radial-gradient(40rem 20rem at -10% 10%, color-mix(in srgb, var(--ok) 8%, transparent), transparent 60%);
+  }
+  .badge {
+    display: inline-flex; align-items: center; gap: 0.55rem; margin: 0 0 1.75rem;
+    font-family: var(--mono); font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase;
+    padding: 0.4rem 0.8rem; border: 1px solid var(--line); border-radius: 999px; color: var(--muted);
+  }
+  .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--ok); box-shadow: 0 0 0 4px color-mix(in srgb, var(--ok) 25%, transparent); animation: pulse 2s infinite; }
+  @keyframes pulse { 50% { box-shadow: 0 0 0 7px color-mix(in srgb, var(--ok) 5%, transparent); } }
+  h1 { font-size: clamp(2.4rem, 6.5vw, 4.6rem); max-width: 18ch; font-weight: 700; }
+  .intro { color: var(--muted); font-size: clamp(1.02rem, 1.6vw, 1.15rem); max-width: 62ch; margin: 1.5rem 0 2rem; }
+  .actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+  .meta {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 1rem;
+    margin: 3.5rem 0 0; padding-top: 1.5rem; border-top: 1px solid var(--line);
+  }
+  .meta dt { font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+  .meta dd { margin: 0.2rem 0 0; font-size: 0.95rem; }
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; margin-top: 3rem; }
+  .stat { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.5rem; }
+  .stat strong { display: block; font-size: 1.9rem; letter-spacing: -0.02em; }
+  .stat span { color: var(--muted); font-size: 0.92rem; }
+</style>

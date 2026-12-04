@@ -1,0 +1,65 @@
+---
+import { content } from '../data/content';
+import { profile } from '../data/profile';
+
+const t = content.contact;
+const links = [
+  profile.whatsapp && { label: 'WhatsApp', href: `https://wa.me/${profile.whatsapp}?text=${encodeURIComponent(t.whatsappMsg)}` },
+  profile.calendar && { label: content.nav.cta, href: profile.calendar },
+  profile.linkedin && { label: 'LinkedIn', href: profile.linkedin },
+  profile.github && { label: 'GitHub', href: profile.github },
+].filter(Boolean) as { label: string; href: string }[];
+---
+
+<section id="contact" class="section">
+  <div class="container box reveal">
+    <p class="label">{t.label}</p>
+    <h2>{t.title}</h2>
+    <p class="text">{t.text}</p>
+
+    <div class="email">
+      <a href={`mailto:${profile.email}`}>{profile.email}</a>
+      <button class="btn copy" type="button" data-email={profile.email} data-done={t.copied}>{t.copy}</button>
+    </div>
+
+    <div class="links">
+      {links.map((l) => <a class="btn" href={l.href} target="_blank" rel="noopener">{l.label} ↗</a>)}
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container inner">
+    <span>© {new Date().getFullYear()} {profile.fullName}</span>
+    <span>{content.footer.built}</span>
+  </div>
+</footer>
+
+<script>
+  document.querySelectorAll<HTMLButtonElement>('.copy').forEach((btn) => {
+    const original = btn.textContent;
+    btn.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(btn.dataset.email ?? '');
+        btn.textContent = btn.dataset.done ?? 'Copied!';
+        setTimeout(() => (btn.textContent = original), 2000);
+      } catch {
+        window.location.href = `mailto:${btn.dataset.email}`;
+      }
+    });
+  });
+</script>
+
+<style>
+  .box {
+    text-align: center; padding: clamp(2.5rem, 6vw, 4.5rem) 1.5rem; border: 1px solid var(--line); border-radius: 24px;
+    background: radial-gradient(40rem 20rem at 50% 0%, color-mix(in srgb, var(--accent) 16%, transparent), transparent 70%), var(--card);
+  }
+  h2 { font-size: clamp(2rem, 5vw, 3.2rem); }
+  .text { color: var(--muted); margin: 1rem auto 2rem; max-width: 50ch; }
+  .email { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 1rem; margin-bottom: 1.5rem; }
+  .email a { font-size: clamp(1.05rem, 2.5vw, 1.4rem); font-weight: 600; text-decoration: none; border-bottom: 1px solid var(--accent); }
+  .links { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.75rem; }
+  .footer { border-top: 1px solid var(--line); padding-block: 2rem; color: var(--muted); font-size: 0.88rem; }
+  .footer .inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; }
+</style>

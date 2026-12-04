@@ -1,0 +1,50 @@
+---
+import { content } from '../data/content';
+
+const t = content.experience;
+---
+
+<section id="experience" class="section">
+  <div class="container">
+    <p class="label">{t.label}</p>
+    <h2 class="section-title">{t.title}</h2>
+    <ol class="timeline">
+      {t.items.map((job) => (
+        <li class="item reveal">
+          <div class="when">
+            <span>{job.period}</span>
+            <span class="place">{job.place}</span>
+          </div>
+          <div>
+            <h3>{job.role} <span class="at">· {job.company}</span></h3>
+            <ul class="points">{job.points.map((pt) => <li>{pt}</li>)}</ul>
+          </div>
+        </li>
+      ))}
+      <li class="item reveal">
+        <div class="when"><span>Education</span></div>
+        <div>
+          <h3>{t.education.title}</h3>
+          <p class="edu">{t.education.place}</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<style>
+  .timeline { list-style: none; margin: 0; padding: 0; }
+  .item {
+    display: grid; grid-template-columns: 220px 1fr; gap: 2rem;
+    padding-block: 2rem; border-bottom: 1px solid var(--line);
+  }
+  .item:first-child { padding-top: 0; }
+  .when { display: flex; flex-direction: column; font-family: var(--mono); font-size: 0.85rem; color: var(--accent); }
+  .place { color: var(--muted); }
+  h3 { font-size: 1.25rem; }
+  .at { color: var(--muted); font-weight: 400; }
+  .points { margin: 1rem 0 0; padding-left: 1.1rem; color: var(--muted); display: grid; gap: 0.35rem; }
+  .points li::marker { color: var(--accent); }
+  .edu { color: var(--muted); margin: 0.4rem 0 0; }
+  @media (max-width: 700px) { .item { grid-template-columns: 1fr; gap: 0.75rem; } }
+</style>
