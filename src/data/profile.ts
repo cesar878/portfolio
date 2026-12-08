@@ -29,6 +29,7 @@ export const stack = [
   'Docker',
   'Podman',
   'GitLab CI/CD',
+  'Jenkins',
   'Terraform',
   'Ansible',
   'AWS',

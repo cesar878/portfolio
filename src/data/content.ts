@@ -38,8 +38,8 @@ export const content = {
       },
       {
         title: 'DevOps & deployment',
-        desc: 'I containerize your app, automate builds and deploys with GitLab CI, and provision infrastructure on AWS as code. Fewer manual steps, safer releases.',
-        tags: ['Docker', 'Podman', 'GitLab CI', 'Terraform', 'Ansible', 'AWS'],
+        desc: 'I containerize your app, automate builds and deploys with GitLab CI, and provision infrastructure on AWS as code, including automated disaster recovery. Fewer manual steps, safer releases.',
+        tags: ['Docker', 'Podman', 'GitLab CI', 'Jenkins', 'Terraform', 'Ansible', 'AWS'],
       },
       {
         title: 'Analytics & tracking',
@@ -72,6 +72,14 @@ export const content = {
         tags: ['Drupal', 'Custom modules', 'Twig', 'SEO'],
         url: 'https://www.uazuay.edu.ec',
         repo: '',
+        image: '',
+      },
+      {
+        title: 'Drupal Disaster Recovery Plan (DRP)',
+        desc: 'Automated disaster recovery for a Drupal site: a Jenkins pipeline validates and applies Terraform to provision a fresh AlmaLinux server, then Ansible playbooks install Nginx, MySQL, PHP 8.1 and Drupal 10 and restore the database and files.',
+        tags: ['Jenkins', 'Terraform', 'Ansible', 'Nginx', 'AlmaLinux', 'Drupal 10'],
+        url: '',
+        repo: 'https://github.com/cesar878/drp',
         image: '',
       },
       {
