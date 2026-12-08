@@ -6,7 +6,7 @@ const y = yearsOfExperience;
 export const content = {
   meta: {
     title: 'César Vele · Drupal Developer & Web Analytics Specialist',
-    description: `Web developer with ${y}+ years of Drupal experience: custom sites, Drupal 7 migrations, GA4/GTM analytics and technical SEO. Working remotely from Ecuador.`,
+    description: `Web developer with ${y}+ years of Drupal experience: custom sites, Drupal 7 migrations, GA4/GTM analytics and full-service SEO. Working remotely from Ecuador.`,
   },
   nav: { services: 'Services', projects: 'Projects', experience: 'Experience', contact: 'Contact', cta: 'Book a call' },
   hero: {
@@ -47,9 +47,9 @@ export const content = {
         tags: ['GA4', 'GTM', 'Looker Studio'],
       },
       {
-        title: 'Technical SEO & ads',
-        desc: 'SEO audits and strategy, link building and domain authority, and Google Ads campaigns tied to real conversions.',
-        tags: ['SEO', 'Backlinks', 'Google Ads'],
+        title: 'SEO & Google Ads',
+        desc: 'End-to-end SEO: keyword research, on-page and content optimization, technical SEO, link building and domain authority. Plus Google Ads campaigns tied to real conversions.',
+        tags: ['On-page', 'Off-page', 'Technical SEO', 'Google Ads'],
       },
     ],
   },

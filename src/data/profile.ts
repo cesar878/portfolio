@@ -29,5 +29,5 @@ export const stack = [
   'Google Tag Manager',
   'Looker Studio',
   'Google Ads',
-  'Technical SEO',
+  'SEO (on-page, off-page, technical)',
 ];
