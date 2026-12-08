@@ -8,7 +8,7 @@ export const profile = {
   startYear: 2018, // used to compute years of experience
 
   email: 'augustocesar878@hotmail.com',
-  linkedin: 'https://www.linkedin.com/in/c%C3%A9sar-augusto-vele-zhingri-4439483b8/',
+  linkedin: 'https://www.linkedin.com/in/cesar-vele',
   github: 'https://github.com/cesar878',
   whatsapp: '593983879508', // digits only, with country code
   calendar: '', // TODO: e.g. 'https://cal.com/tu-usuario/30min'
