@@ -27,6 +27,8 @@ const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site).href : un
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="theme-color" content="#0b0d12" />
     <script is:inline>document.documentElement.classList.add('js');</script>
+    <!-- Vercel Web Analytics (served by Vercel only; 404 on localhost is expected) -->
+    <script is:inline defer src="/_vercel/insights/script.js"></script>
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
