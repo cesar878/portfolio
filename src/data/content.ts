@@ -6,7 +6,7 @@ const y = yearsOfExperience;
 export const content = {
   meta: {
     title: 'César Vele · Drupal Developer & DevOps Engineer',
-    description: `Web developer with ${y}+ years of Drupal experience: custom sites, containerized CI/CD deployments, GA4/GTM analytics and full-service SEO. Working remotely from Ecuador.`,
+    description: `Web developer with ${y}+ years of Drupal experience: custom Drupal 11 modules and themes, containerized CI/CD deployments, GA4/GTM analytics and full-service SEO. Working remotely from Ecuador.`,
   },
   nav: { services: 'Services', projects: 'Projects', experience: 'Experience', contact: 'Contact', cta: 'Book a call' },
   hero: {
@@ -32,9 +32,9 @@ export const content = {
     title: 'Four ways I can help you',
     items: [
       {
-        title: 'Drupal sites & platforms',
-        desc: 'Custom development: bespoke modules, Twig themes, content types and REST API integrations.',
-        tags: ['Drupal', 'PHP', 'Twig', 'Composer'],
+        title: 'Drupal 10/11 development',
+        desc: 'Custom modules built to your business rules, Twig themes from your design, content architecture and REST API integrations, on current Drupal.',
+        tags: ['Drupal 11', 'Custom modules', 'Twig', 'PHP', 'Composer'],
       },
       {
         title: 'DevOps & deployment',
@@ -60,8 +60,8 @@ export const content = {
       // TODO: add your projects. "url" and "image" are optional (put images in /public).
       {
         title: 'uazuay.edu.ec institutional portal',
-        desc: 'Migrated institutional subdomains from Drupal 7 to Drupal 8, with custom Twig themes and an SEO strategy across several subdomains.',
-        tags: ['Drupal 8', 'Twig', 'SEO'],
+        desc: 'Custom modules and Twig themes for the university web platform and its subdomains, with an SEO strategy across the domain.',
+        tags: ['Drupal', 'Custom modules', 'Twig', 'SEO'],
         url: 'https://www.uazuay.edu.ec',
         image: '',
       },
@@ -98,8 +98,8 @@ export const content = {
         period: 'Apr 2018 – Present',
         place: 'Cuenca, Ecuador',
         points: [
-          'Migrated institutional subdomains from Drupal 7 to Drupal 8.',
-          'Built custom Twig themes and bespoke modules.',
+          'Built several custom Drupal modules and Twig themes, up to Drupal 11.',
+          'Upgraded institutional subdomains across Drupal versions.',
           'RESTful API integrations, Composer and Drush workflows.',
           'SEO strategy and Google Ads campaign management.',
           'Tracking with GA4, GTM and Looker Studio reports.',

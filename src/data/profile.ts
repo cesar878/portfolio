@@ -18,7 +18,8 @@ export const yearsOfExperience = new Date().getFullYear() - profile.startYear;
 
 // Technologies shown as chips. Add or remove freely.
 export const stack = [
-  'Drupal',
+  'Drupal 10 / 11',
+  'Custom modules',
   'PHP',
   'Twig',
   'Composer',
