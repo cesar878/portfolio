@@ -57,12 +57,21 @@ export const content = {
     label: 'Projects',
     title: 'Selected work',
     items: [
-      // TODO: add your projects. "url" and "image" are optional (put images in /public).
+      // Add your projects here. "url", "repo" and "image" are optional (put images in /public).
+      {
+        title: 'Herbario Azuay specimen explorer',
+        desc: 'Custom Drupal module (8 to 11) that powers the public herbarium catalog: Vue.js search over a REST API, Twig detail pages with photos and maps, SEO-friendly slug URLs with 301 redirects, and dynamic meta, Open Graph and Twitter tags for every specimen.',
+        tags: ['Drupal 11', 'Custom module', 'Twig', 'Vue.js', 'REST API', 'SEO'],
+        url: 'https://herbario.uazuay.edu.ec',
+        repo: 'https://github.com/cesar878/muestras-plantas',
+        image: '',
+      },
       {
         title: 'uazuay.edu.ec institutional portal',
         desc: 'Custom modules and Twig themes for the university web platform and its subdomains, with an SEO strategy across the domain.',
         tags: ['Drupal', 'Custom modules', 'Twig', 'SEO'],
         url: 'https://www.uazuay.edu.ec',
+        repo: '',
         image: '',
       },
       {
@@ -70,6 +79,7 @@ export const content = {
         desc: 'Migrated legacy PHP sites to the T3 Stack, packaged them in Podman containers and deployed them through an automated GitLab CI pipeline.',
         tags: ['T3 Stack', 'Podman', 'GitLab CI'],
         url: '',
+        repo: '',
         image: '',
       },
       {
@@ -77,6 +87,7 @@ export const content = {
         desc: 'Implemented and monitored events and conversions with GA4 and Google Tag Manager, with Looker Studio reports for the uazuay.edu.ec domain.',
         tags: ['GA4', 'GTM', 'Looker Studio'],
         url: '',
+        repo: '',
         image: '',
       },
       {
@@ -84,6 +95,7 @@ export const content = {
         desc: 'Built and maintained institutional Google Ads campaigns, and restructured backlinks to improve domain authority.',
         tags: ['Google Ads', 'SEO', 'Backlinks'],
         url: '',
+        repo: '',
         image: '',
       },
     ],
