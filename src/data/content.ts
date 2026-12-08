@@ -6,7 +6,7 @@ const y = yearsOfExperience;
 export const content = {
   meta: {
     title: 'César Vele · Drupal Developer & DevOps Engineer',
-    description: `Web developer with ${y}+ years of Drupal experience: custom sites, Drupal 7 migrations, containerized CI/CD deployments, GA4/GTM analytics and full-service SEO. Working remotely from Ecuador.`,
+    description: `Web developer with ${y}+ years of Drupal experience: custom sites, containerized CI/CD deployments, GA4/GTM analytics and full-service SEO. Working remotely from Ecuador.`,
   },
   nav: { services: 'Services', projects: 'Projects', experience: 'Experience', contact: 'Contact', cta: 'Book a call' },
   hero: {
@@ -24,23 +24,17 @@ export const content = {
   },
   stats: [
     [`${y}+`, 'years building with Drupal'],
-    ['D7 → D8+', 'institutional site migrations'],
     ['CI/CD', 'containerized deploys with GitLab, Docker & Podman'],
     ['GA4 · GTM', 'event and conversion tracking'],
   ],
   services: {
     label: 'What I do',
-    title: 'Five ways I can help you',
+    title: 'Four ways I can help you',
     items: [
       {
         title: 'Drupal sites & platforms',
         desc: 'Custom development: bespoke modules, Twig themes, content types and REST API integrations.',
         tags: ['Drupal', 'PHP', 'Twig', 'Composer'],
-      },
-      {
-        title: 'Drupal 7 migration',
-        desc: 'Drupal 7 no longer gets security support. I move your site to a current version while keeping content, URLs and rankings.',
-        tags: ['Drupal 7 → 10/11', 'Drush', 'Redirects'],
       },
       {
         title: 'DevOps & deployment',
