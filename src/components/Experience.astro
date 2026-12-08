@@ -21,13 +21,15 @@ const t = content.experience;
           </div>
         </li>
       ))}
-      <li class="item reveal">
-        <div class="when"><span>Education</span></div>
-        <div>
-          <h3>{t.education.title}</h3>
-          <p class="edu">{t.education.place}</p>
-        </div>
-      </li>
+      {t.education.map((edu, i) => (
+        <li class="item reveal">
+          <div class="when"><span>{i === 0 ? 'Education' : ''}</span></div>
+          <div>
+            <h3>{edu.title}</h3>
+            <p class="edu">{edu.place}</p>
+          </div>
+        </li>
+      ))}
     </ol>
   </div>
 </section>
